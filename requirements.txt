@@ -1,0 +1,14 @@
+# Install PyTorch FIRST, built for your GPU. The RTX 5080 is a Blackwell card (sm_120) and needs a CUDA 12.8+
+# build; Python 3.14 needs torch 2.9 or newer:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Then:
+#   pip install -r requirements.txt
+torch>=2.9
+transformers>=4.53
+gradio>=5.0
+
+# Optional: 8-bit AdamW for 6 GB GPUs (train.py --optim adamw8bit)
+# bitsandbytes>=0.45
+
+# Optional: only for converting the model to GGUF with llama.cpp (README section 6)
+# sentencepiece>=0.1.98,<0.3.0

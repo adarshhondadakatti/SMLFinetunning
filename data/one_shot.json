@@ -1,0 +1,35 @@
+{
+ "text": "Agarwal Solutions Pvt Ltd\n113, Bank Road\nLucknow - 278177\nState Name : Uttar Pradesh, Code : 09\nGSTIN No: 09LSDCA3737D2ZK\nContact: +91-7490873497\nEmail: agarwal50@yahoo.co.in\n\nINVOICE\n\nState of Supply: 07 - DELHI\nBill No.: 2526/E/2666\nBill Date: August 15, 2025\n\nCustomer Details\nRao & Associates\n6th Floor, City Mall\nCivil Lines\nNew Delhi - 111351\nState Name : Delhi, Code : 07\nGSTIN/UIN: 07CCWFR0091W1ZT\n\n#  Description of Goods/Services                            SAC/HSN  Quantity  UOM   Rate/Unit  GST%  Taxable Amt\n1  Annual Maintenance Contract - Air Conditioners - Annual  998719          1  Nos   49,813.00   18%    49,813.00\n2  Goods Transport Charges                                  996511          1  Trip  18,362.00    5%    18,362.00\n\n                                                   Taxable Amount  68,175.00\n                                                Integrated Tax 5%     918.10\n                                               Integrated Tax 18%   8,966.34\n                                             Integrated Tax Total   9,884.44\n                                                       Net Amount  78,059.44\n\nIn Words: Rupees Seventy Eight Thousand Fifty Nine and Forty Four Paise Only\n\nCompany's Bank Details\nBank Name: Canara Bank\nAccount No: 596237904723590\nIFSC: MEPF0589813\n\nAuthorized Signature",
+ "target": {
+  "invoice_number": "2526/E/2666",
+  "invoice_date": "2025-08-15",
+  "seller_name": "Agarwal Solutions Pvt Ltd",
+  "seller_gstin": "09LSDCA3737D2ZK",
+  "buyer_name": "Rao & Associates",
+  "buyer_gstin": "07CCWFR0091W1ZT",
+  "place_of_supply": "Delhi",
+  "line_items": [
+   {
+    "description": "Annual Maintenance Contract - Air Conditioners - Annual",
+    "hsn": "998719",
+    "quantity": 1,
+    "rate": 49813.0,
+    "gst_rate": 18,
+    "amount": 49813.0
+   },
+   {
+    "description": "Goods Transport Charges",
+    "hsn": "996511",
+    "quantity": 1,
+    "rate": 18362.0,
+    "gst_rate": 5,
+    "amount": 18362.0
+   }
+  ],
+  "taxable_value": 68175.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 9884.44,
+  "total_amount": 78059.44
+ }
+}

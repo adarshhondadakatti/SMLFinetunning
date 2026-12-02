@@ -1,0 +1,45 @@
+# Internal project plan (kept out of the repository)
+plan.md
+
+# Local editor / app config
+.claude/
+
+# Real client invoices never go into version control
+data/real/
+data/test_real.jsonl
+
+# Reproducible from build_dataset.py (seeded)
+data/*.jsonl
+data/stats.json
+
+# Models and results
+outputs/
+results/
+
+.venv/
+__pycache__/
+*.pyc
+
+# llama.cpp binaries/source and GGUF models (downloaded / generated)
+tools/
+
+# Frozen v1 training data (for the v1 vs v2 comparison)
+data/v1/
+results_v1/
+
+# Fine-tuned weights: 512 MB, rebuilt by train.py
+gemma3-270m-gst/
+
+# Scanned PDFs rendered to PNGs for OCR (local scratch)
+_scanned_png/
+
+# Scratch folder of real invoice text
+data/real_txt/
+
+# Reports and runs built from real invoices (contain client data)
+results_real/
+new_report.html
+result.html
+
+# Stale leftover from the deleted compare_models.py
+comparison_report.html
